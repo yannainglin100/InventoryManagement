@@ -305,6 +305,9 @@ const App = () => {
                     <span style={{ color: COLORS[f.state], fontWeight: 'bold', fontSize: '16px' }}>
                       {f.state.toUpperCase()}
                     </span>
+                    <span style={{ fontWeight: 'bold', opacity: 0.8 }}>
+                      {(f.prob * 100).toFixed(1)}% Confidence
+                    </span>
                   </div>
                 </div>
               ))}
